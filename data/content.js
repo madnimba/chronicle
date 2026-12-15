@@ -2,7 +2,7 @@
 window.SITE_CONTENT = {
   "site": {
     "description": "Wasif Islam Saad: research in consumer psychology, brand ethics, and trust.",
-    "lastUpdated": "October 2026",
+    "lastUpdated": "December 2026",
     "footerNote": "",
     "autoDate": true
   },
@@ -60,41 +60,6 @@ window.SITE_CONTENT = {
   },
   "papers": [
     {
-      "id": "001",
-      "slug": "ethical-leadership",
-      "title": "When Credibility Is Low, Leadership Matters More: Ethical Leadership and Perceived Brand Ethicality",
-      "year": 2026,
-      "authors": [
-        {
-          "given": "Mahmud",
-          "family": "Hassan"
-        },
-        {
-          "given": "Wasif Islam",
-          "family": "Saad"
-        },
-        {
-          "given": "Shohail",
-          "family": "Ahmed"
-        },
-        {
-          "given": "Syeda Raisa",
-          "family": "Anam"
-        }
-      ],
-      "abstract": "This study examines how ethical leadership influences consumers’ perceptions of brand ethicality, drawing on signaling theory. We propose that ethical leadership serves as a visible signal of a brand’s moral orientation, with brand credibility moderating this relationship and brand integrity and brand social responsibility serving as mediating pathways. Using a 2 × 2 between-subjects experimental design, we test the proposed framework with 278 participants. The findings show that ethical leadership positively influences brand ethicality. The results further reveal that brand credibility negatively moderates this relationship, such that ethical leadership has a stronger positive effect when brand credibility is low. In addition, brand integrity and brand social responsibility mediate the relationship between ethical leadership and brand ethicality. This study contributes to ethical leadership and ethical branding research by showing how leadership ethics shape consumer-level brand evaluations.",
-      "status": "review",
-      "journal": "Journal of Global Scholars of Marketing Science",
-      "abdc": "",
-      "sjr": "",
-      "submission": "",
-      "doi": "",
-      "url": "",
-      "keywords": [],
-      "featured": true,
-      "requestable": true
-    },
-    {
       "id": "002",
       "slug": "innovativeness-word-of-mouth",
       "title": "Innovation to word of mouth: The roles of product usefulness, brand distinctiveness, and country image.",
@@ -130,6 +95,41 @@ window.SITE_CONTENT = {
       "requestable": true
     },
     {
+      "id": "001",
+      "slug": "ethical-leadership",
+      "title": "When Credibility Is Low, Leadership Matters More: Ethical Leadership and Perceived Brand Ethicality",
+      "year": 2026,
+      "authors": [
+        {
+          "given": "Mahmud",
+          "family": "Hassan"
+        },
+        {
+          "given": "Wasif Islam",
+          "family": "Saad"
+        },
+        {
+          "given": "Shohail",
+          "family": "Ahmed"
+        },
+        {
+          "given": "Syeda Raisa",
+          "family": "Anam"
+        }
+      ],
+      "abstract": "This study examines how ethical leadership influences consumers’ perceptions of brand ethicality, drawing on signaling theory. We propose that ethical leadership serves as a visible signal of a brand’s moral orientation, with brand credibility moderating this relationship and brand integrity and brand social responsibility serving as mediating pathways. Using a 2 × 2 between-subjects experimental design, we test the proposed framework with 278 participants. The findings show that ethical leadership positively influences brand ethicality. The results further reveal that brand credibility negatively moderates this relationship, such that ethical leadership has a stronger positive effect when brand credibility is low. In addition, brand integrity and brand social responsibility mediate the relationship between ethical leadership and brand ethicality. This study contributes to ethical leadership and ethical branding research by showing how leadership ethics shape consumer-level brand evaluations.",
+      "status": "review",
+      "journal": "Journal of Global Scholars of Marketing Science",
+      "abdc": "",
+      "sjr": "",
+      "submission": "",
+      "doi": "",
+      "url": "",
+      "keywords": [],
+      "featured": true,
+      "requestable": true
+    },
+    {
       "id": "006",
       "slug": "data-monetization",
       "title": "Credit for Candor: How Voluntary Disclosure of Data Monetization Builds Brand Authenticity",
@@ -161,7 +161,7 @@ window.SITE_CONTENT = {
       "requestable": true
     },
     {
-      "id": "003",
+      "id": "004",
       "slug": "ai-disclosure",
       "title": "The Ethical Value of AI Disclosure: How Transparency, Credibility, and Brand Reputation Shape Consumer Judgments",
       "year": 2026,
