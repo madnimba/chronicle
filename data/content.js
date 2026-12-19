@@ -188,6 +188,29 @@ window.SITE_CONTENT = {
       "requestable": true
     },
     {
+      "id": "007",
+      "slug": "cybersecurity-certification",
+      "title": "Credential Contamination: When Persuasion Undermines Independent\nEvidence.",
+      "year": 2026,
+      "authors": [
+        {
+          "given": "Wasif Islam",
+          "family": "Saad"
+        }
+      ],
+      "abstract": "",
+      "status": "working",
+      "journal": "",
+      "abdc": "",
+      "sjr": "",
+      "submission": "",
+      "doi": "",
+      "url": "",
+      "keywords": [],
+      "featured": false,
+      "requestable": true
+    },
+    {
       "id": "004",
       "slug": "ai-disclosure",
       "title": "The Ethical Value of AI Disclosure: How Transparency, Credibility, and Brand Reputation Shape Consumer Judgments",
@@ -212,29 +235,6 @@ window.SITE_CONTENT = {
       "url": "",
       "keywords": [],
       "featured": true,
-      "requestable": true
-    },
-    {
-      "id": "007",
-      "slug": "cybersecurity-certification",
-      "title": "When More Reassurance Means Less Trust: Cybersecurity Certification, Self-Claims, and  Purchase Intention",
-      "year": 2026,
-      "authors": [
-        {
-          "given": "Wasif Islam",
-          "family": "Saad"
-        }
-      ],
-      "abstract": "As digital transactions expand and businesses collect more personal information, cybersecurity has become a critical concern for consumers and brands. Consumers cannot readily verify how well firms protect their personal and payment data, making security communication central to trust formation. This study examines whether pairing third-party cybersecurity certification with a brand’s own security claim strengthens or undermines consumer confidence. Drawing on signaling theory and the persuasion knowledge model, we propose that promotional claims can weaken the value of independent credentials by making persuasive intent more salient. A 2 × 2 experiment involving online consumers independently varied the presence of certification and a brand-authored security claim on a fictitious retailer’s checkout screen. Certification alone increased brand trust and purchase intention, whereas the self-claim alone produced no independent benefit. Pairing the claim with certification weakened the credential’s effect on trust and reduced its indirect influence on purchase intention through trust. Persuasion knowledge activation was highest when both elements appeared together, providing evidence consistent with, but not establishing, the proposed explanation. These findings extend signaling theory by demonstrating that a weak, unverified claim can diminish the value of a stronger, independently verified signal. They also shift cybersecurity research toward understanding how communicating readiness creates consumer value. For brands, the results suggest that presenting credible certification plainly can be more effective than reinforcing it with promotional security language.",
-      "status": "prep",
-      "journal": "Journal of Consumer Behaviour",
-      "abdc": "A",
-      "sjr": "Q1",
-      "submission": "",
-      "doi": "",
-      "url": "",
-      "keywords": [],
-      "featured": false,
       "requestable": true
     }
   ]
