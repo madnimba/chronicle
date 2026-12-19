@@ -36,8 +36,6 @@ window.SITE_CONTENT = {
     "interests": [
       "Consumer Psychology",
       "Branding",
-      "Marketing Communications",
-      "Digital Marketing",
       "Consumer Decision-Making"
     ],
     "featuredCount": 6,
