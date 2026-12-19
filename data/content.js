@@ -48,8 +48,6 @@ window.SITE_CONTENT = {
     "topics": [
       "Consumer Psychology",
       "Branding",
-      "Marketing Communications",
-      "Digital Marketing",
       "Consumer Decision-Making"
     ],
     "requestNote": "Full manuscripts are not posted publicly. An extended abstract is available on request.",
