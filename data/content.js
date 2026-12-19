@@ -176,8 +176,8 @@ window.SITE_CONTENT = {
         }
       ],
       "abstract": "",
-      "status": "review",
-      "journal": "Journal of Advertising Research",
+      "status": "working",
+      "journal": "",
       "abdc": "A",
       "sjr": "Q1",
       "submission": "December 2026",
