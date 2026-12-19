@@ -213,23 +213,19 @@ window.SITE_CONTENT = {
     {
       "id": "004",
       "slug": "ai-disclosure",
-      "title": "The Ethical Value of AI Disclosure: How Transparency, Credibility, and Brand Reputation Shape Consumer Judgments",
+      "title": "The Moral Afterlife of AI Transparency: How Corporate Disclosure Shapes Consumer Accountability. ",
       "year": 2026,
       "authors": [
         {
           "given": "Wasif Islam",
           "family": "Saad"
-        },
-        {
-          "given": "Shadman Sakib",
-          "family": "Khan"
         }
       ],
-      "abstract": "Research on AI disclosure has largely emphasized its potential to weaken consumer responses to advertising. This study asks whether revealing AI involvement can nevertheless improve perceptions of the brand’s ethical character. Drawing on signaling theory, it examines how perceived transparency and credibility explain this response and how brand reputation shapes its strength. A 2 × 2 experiment compared reactions to advertising campaign scenarios with and without AI disclosure across two brands with different reputations. Disclosure increased perceived brand ethicality, with transparency and credibility serving as parallel, partially mediating pathways. The estimated indirect effect through transparency was larger than that through credibility. Both brands benefited from disclosure, although the improvement was greater for the higher-reputation brand. These findings extend AI disclosure research from evaluations of advertising content to moral judgments about the organization behind it. They suggest that disclosure can serve as a positive signal of brand conduct, with its value shaped by consumers’ prior perceptions of the sender. The study offers insight into how brands can communicate AI involvement while strengthening perceptions of openness and ethical responsibility.",
-      "status": "prep",
-      "journal": "Psychology & Marketing",
-      "abdc": "A",
-      "sjr": "Q1",
+      "abstract": "When a company reveals a practice consumers dislike, consumers learn what the company does and that it chose to tell them. We propose that consumers evaluate these separately and that a favorable inference about the act of disclosure carries over to how they later judge the company and what they tell others about it. Five experiments on disclosure of artificial intelligence (AI) use in advertising, fully designed and awaiting data collection, will test this account. Study 1 tests whether voluntary disclosure raises perceived honesty and moral character relative to learning the same fact from a neutral third party without making the AI use more acceptable, even as it lowers trust relative to not knowing. Study 2 tests whether this moral standing depends on cues to the company’s motive. Studies 3 to 5 test whether, when the company later commits an unrelated, clearly established wrong, consumers who received a voluntary disclosure judge it nearly as wrong but recommend less punishment and are less likely to pass on a factual warning. The design separates this moral credit from the company’s simply speaking for itself (mandatory disclosure), from moral credentials and attributional protection (ambiguous responsibility), and from general liking (an equally liked nonmoral achievement), and calibrates candor against a good deed of equal moral standing. Pretests have established the stimuli. If the predictions hold, how consumers learn about a company may shape not only how they judge it but also what they tell others about its wrongdoing.",
+      "status": "working",
+      "journal": "",
+      "abdc": "",
+      "sjr": "",
       "submission": "",
       "doi": "",
       "url": "",
