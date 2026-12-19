@@ -68,6 +68,10 @@ window.SITE_CONTENT = {
           "family": "Hassan"
         },
         {
+          "given": "Katarina",
+          "family": "Zvarikova"
+        },
+        {
           "given": "Wasif Islam",
           "family": "Saad"
         },
