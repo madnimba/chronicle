@@ -130,6 +130,33 @@ window.SITE_CONTENT = {
       "requestable": true
     },
     {
+      "id": "008",
+      "slug": "borrowed-trust",
+      "title": "Borrowed Trust: How a Leader's Reputation Changes What Consumers\nVerify About a Financial Provider",
+      "year": 2026,
+      "authors": [
+        {
+          "given": "Wasif Islam",
+          "family": "Saad"
+        },
+        {
+          "given": "Mahmud",
+          "family": "Hassan"
+        }
+      ],
+      "abstract": "Consumers often decide whether to trust an unfamiliar financial provider before they can verify how it behaves, while the reputation of the person who leads it is readily available. We examine whether a leader’s reputation changes which independent evidence about the institution consumers choose to pay for. In three incentive-compatible experiments (N = 1,787), a chief executive’s reputation for honesty lowered consumers’ willingness to pay for an independent report on the provider’s honest dealing but not for a report on its operational reliability, whereas a reputation for competence did the reverse (Study 1). A chief executive’s honest record lowered demand for the honesty report as much as the provider’s own honest record did, and the two together lowered it no further (Study 2). The effect was just as large when an independent trustee rather than the chief executive set the provider’s fee and complaint policy, and it was accompanied by more favourable beliefs about how the provider would treat its customers (Study 3). A fourth experiment, fully designed and awaiting data collection, will test with real money whether this reduced verification lowers the expected value of consumers’ decisions, and whether a single question about what consumers actually know of the provider’s fees restores verification among those exposed to the honest chief executive while leaving other consumers’ verification unchanged (Study 4). A business can borrow more than trust from its leader: it can also borrow relief from scrutiny on the very dimension the leader is known for.",
+      "status": "working",
+      "journal": "European Journal of Marketing",
+      "abdc": "A*",
+      "sjr": "Q1",
+      "submission": "",
+      "doi": "",
+      "url": "",
+      "keywords": [],
+      "featured": false,
+      "requestable": true
+    },
+    {
       "id": "006",
       "slug": "data-monetization",
       "title": "Credit for Candor: How Voluntary Disclosure of Data Monetization Builds Brand Authenticity",
@@ -185,33 +212,6 @@ window.SITE_CONTENT = {
       "url": "",
       "keywords": [],
       "featured": true,
-      "requestable": true
-    },
-    {
-      "id": "008",
-      "slug": "borrowed-trust",
-      "title": "Borrowed Trust: The Promise and Fragility of CEO Moral Reputation in Financial Services",
-      "year": 2026,
-      "authors": [
-        {
-          "given": "Wasif Islam",
-          "family": "Saad"
-        },
-        {
-          "given": "Mirza M.",
-          "family": "Ferdous"
-        }
-      ],
-      "abstract": "Trust is central to financial services, where consumers must often commit money before they can verify a provider’s reliability. This study examines whether a CEO’s moral reputation can compensate for limited institutional credibility and how that reputation shapes consumer responses to subsequent misconduct. Drawing on signaling theory and distinctions between personal and institutional sources of trust, two experiments tested responses to a fictitious mobile financial services provider using hypothetical monetary allocations. Study 1 found that CEO moral reputation increased willingness to entrust money when institutional credibility was low but provided no detectable benefit when credibility was high. Perceived organizational benevolence mediated this effect, and the advantage under low credibility was strongest among financially vulnerable consumers. Study 2 revealed the fragility of this borrowed trust: following an integrity violation involving undisclosed charges, willingness to entrust money declined more sharply under high CEO moral reputation, eliminating the initial advantage. Perceived corporate hypocrisy and moral outrage mediated this greater decline. These findings extend research on leader morality to consumer financial decisions and demonstrate that personal and institutional assurances can function as substitutes. They also reveal an asymmetric downside: the moral standing that helps an unproven provider attract trust raises expectations, intensifying responses to misconduct. CEO moral reputation, therefore, offers a conditional source of reassurance whose value depends on institutional credibility and consistency between reputation and organizational conduct.",
-      "status": "prep",
-      "journal": "Journal of Business Research",
-      "abdc": "A",
-      "sjr": "Q1",
-      "submission": "",
-      "doi": "",
-      "url": "",
-      "keywords": [],
-      "featured": false,
       "requestable": true
     },
     {
