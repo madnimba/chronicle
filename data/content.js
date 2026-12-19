@@ -82,7 +82,7 @@ window.SITE_CONTENT = {
       ],
       "abstract": "Product innovativeness is widely recognized as a driver of favorable consumer and market outcomes; however, limited understanding exists regarding how product innovativeness translates into consumers’ word of mouth (WOM) behavior. Drawing on signaling theory, this study examines the direct effect of product innovativeness on WOM and investigates the mediating roles of product usefulness and brand distinctiveness, alongside the moderating role of country of origin (COO) image. A 2 × 2 between-subjects experiment was conducted using 245 consumers in Bangladesh, employing product innovativeness (incremental vs. radical innovation) and COO image (high vs. low) as experimental manipulations. The findings reveal that product innovativeness positively influences WOM. Furthermore, product usefulness and brand distinctiveness significantly mediate this relationship, indicating that consumers are more likely to engage in WOM when innovative products are perceived as functionally beneficial and capable of enhancing brand differentiation. However, the COO image does not significantly moderate the relationship between product innovativeness and WOM. This study extends signaling theory by demonstrating how consumers translate innovation signals into communication behavior and contributes to the innovation and WOM literature by identifying key product- and brand-level mechanisms underlying this relationship.",
       "status": "review",
-      "journal": "Asia Pacific Journal of Marketing and Logistics",
+      "journal": "Cogent Business and Management",
       "abdc": "A",
       "sjr": "Q1",
       "submission": "",
