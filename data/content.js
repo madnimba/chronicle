@@ -184,7 +184,7 @@ window.SITE_CONTENT = {
       "doi": "",
       "url": "",
       "keywords": [],
-      "featured": true,
+      "featured": false,
       "requestable": true
     },
     {
