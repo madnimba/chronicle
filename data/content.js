@@ -153,7 +153,7 @@ window.SITE_CONTENT = {
       "doi": "",
       "url": "",
       "keywords": [],
-      "featured": false,
+      "featured": true,
       "requestable": true
     },
     {
